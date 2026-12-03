@@ -2,7 +2,7 @@
 
 **➜ [Interactive dashboard](https://jasper-bolante.github.io/paper-trader/)** — hover/click any term to learn what it means, toggle the chart lines, and browse full trade history.
 
-_Updated 2026-12-03 16:01 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
+_Updated 2026-12-03 20:57 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
 
 ![equity curve](docs/equity_curve.svg)
 
@@ -10,10 +10,10 @@ _Updated 2026-12-03 16:01 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | | |
 |---|---:|
-| **Equity (net of tax reserve)** | **$19,026.99** |
-| Total return since inception | -4.87% |
+| **Equity (net of tax reserve)** | **$19,028.17** |
+| Total return since inception | -4.86% |
 | S&P 500 benchmark (same $ , dividends reinvested) | $19,768.71 (-1.16%) |
-| Positions value | $5,732.75 |
+| Positions value | $5,733.93 |
 | Settled cash | $13,307.15 |
 | Unsettled cash (T+1) | $3.50 |
 | Tax reserve | $16.41 |
@@ -32,8 +32,8 @@ _Updated 2026-12-03 16:01 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | Symbol | Qty | Avg basis | Last | Value | Unrealized | Stop |
 |---|---:|---:|---:|---:|---:|---:|
-| EL | 10 | $105.95 | $116.77 | $1,167.70 | $108.22 | $103.42 |
-| SPY | 5 | $743.10 | $737.81 | $3,689.05 | $-26.45 | — |
+| EL | 10 | $105.95 | $116.30 | $1,163.00 | $103.52 | $103.42 |
+| SPY | 5 | $743.10 | $738.99 | $3,694.93 | $-20.57 | — |
 | TECH | 12 | $72.32 | $73.00 | $876.00 | $8.16 | $65.58 |
 
 ## Realized gains & tax
@@ -46,6 +46,8 @@ Dividends received: $109.41. Assumed rates: 24% short-term, 15% long-term, 15% d
 
 ## Recent decisions
 
+- `2026-12-03T20:57` no_trade — no signals crossed action thresholds this hour
+- `2026-12-03T20:57` no_trade skip_entry — no entries: drawdown state 'no_buys'
 - `2026-12-03T16:01` no_trade — no signals crossed action thresholds this hour
 - `2026-12-03T16:01` no_trade skip_entry — no entries: drawdown state 'no_buys'
 - `2026-12-02T16:44` no_trade skip_entry — no entries: drawdown state 'no_buys'
@@ -59,7 +61,5 @@ Dividends received: $109.41. Assumed rates: 24% short-term, 15% long-term, 15% d
 - `2026-11-24T23:13` system — eod_complete
 - `2026-11-24T01:09` system — eod_complete
 - `2026-11-20T21:27` system — eod_complete
-- `2026-11-19T21:43` system — eod_complete
-- `2026-11-18T21:31` system — eod_complete
 
 _Full decision log: `state/decisions.jsonl` · full history: `state/trader.db`_
