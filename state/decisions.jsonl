@@ -3512,3 +3512,4 @@
 {"ts": "2026-12-03T20:57:56+00:00", "run_id": "20261203T155755-90f025", "kind": "no_trade", "symbol": null, "action": null, "detail": {"reason": "no signals crossed action thresholds this hour", "drawdown_state": "no_buys", "equity": 19028.17, "settled_cash": 13307.15, "positions": 3}}
 {"ts": "2026-12-04T21:35:04+00:00", "run_id": "20261204T163504-30053e", "kind": "system", "symbol": null, "action": null, "detail": {"event": "eod_complete", "equity": 18952.39, "hwm": 20726.58}}
 {"ts": "2026-12-08T03:07:47+00:00", "run_id": "20261207T220747-c1999b", "kind": "system", "symbol": null, "action": null, "detail": {"event": "eod_complete", "equity": 18910.19, "hwm": 20726.58}}
+{"ts": "2026-12-09T00:16:07+00:00", "run_id": "20261208T191606-7c3083", "kind": "system", "symbol": null, "action": null, "detail": {"event": "eod_complete", "equity": 18933.19, "hwm": 20726.58}}
