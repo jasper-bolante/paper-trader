@@ -2,7 +2,7 @@
 
 **➜ [Interactive dashboard](https://jasper-bolante.github.io/paper-trader/)** — hover/click any term to learn what it means, toggle the chart lines, and browse full trade history.
 
-_Updated 2026-12-09 00:16 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
+_Updated 2026-12-10 04:28 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
 
 ![equity curve](docs/equity_curve.svg)
 
@@ -10,10 +10,10 @@ _Updated 2026-12-09 00:16 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | | |
 |---|---:|
-| **Equity (net of tax reserve)** | **$18,933.19** |
-| Total return since inception | -5.33% |
-| S&P 500 benchmark (same $ , dividends reinvested) | $19,542.69 (-2.29%) |
-| Positions value | $5,638.95 |
+| **Equity (net of tax reserve)** | **$18,926.04** |
+| Total return since inception | -5.37% |
+| S&P 500 benchmark (same $ , dividends reinvested) | $19,591.51 (-2.04%) |
+| Positions value | $5,631.80 |
 | Settled cash | $13,307.15 |
 | Unsettled cash (T+1) | $3.50 |
 | Tax reserve | $16.41 |
@@ -22,18 +22,18 @@ _Updated 2026-12-09 00:16 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | Metric | Portfolio | Benchmark |
 |---|---:|---:|
-| Total return | -5.40% | -2.46% |
-| Annualized volatility | 12.12% | 16.90% |
-| Sharpe (rf 4%) | -1.38 | -0.51 |
+| Total return | -5.43% | -2.21% |
+| Annualized volatility | 12.06% | 16.82% |
+| Sharpe (rf 4%) | -1.38 | -0.47 |
 | Max drawdown | 10.59% | 10.96% |
-| EOD observations | 105 | 105 |
+| EOD observations | 106 | 106 |
 
 ## Positions
 
 | Symbol | Qty | Avg basis | Last | Value | Unrealized | Stop |
 |---|---:|---:|---:|---:|---:|---:|
-| EL | 10 | $105.95 | $114.01 | $1,140.10 | $80.62 | $103.42 |
-| SPY | 5 | $743.10 | $724.57 | $3,622.85 | $-92.65 | — |
+| EL | 10 | $105.95 | $112.39 | $1,123.90 | $64.42 | $103.42 |
+| SPY | 5 | $743.10 | $726.38 | $3,631.90 | $-83.60 | — |
 | TECH | 12 | $72.32 | $73.00 | $876.00 | $8.16 | $65.70 |
 
 ## Realized gains & tax
@@ -46,6 +46,7 @@ Dividends received: $109.41. Assumed rates: 24% short-term, 15% long-term, 15% d
 
 ## Recent decisions
 
+- `2026-12-09T00:16` system — eod_complete
 - `2026-12-08T03:07` system — eod_complete
 - `2026-12-04T21:35` system — eod_complete
 - `2026-12-03T20:57` no_trade — no signals crossed action thresholds this hour
@@ -60,6 +61,5 @@ Dividends received: $109.41. Assumed rates: 24% short-term, 15% long-term, 15% d
 - `2026-12-01T04:07` system **EL** — cash settles on pay date; 15% dividend tax reserved
 - `2026-11-27T22:16` system — eod_complete
 - `2026-11-25T22:40` system — eod_complete
-- `2026-11-24T23:13` system — eod_complete
 
 _Full decision log: `state/decisions.jsonl` · full history: `state/trader.db`_
