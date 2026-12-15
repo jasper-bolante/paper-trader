@@ -2,7 +2,7 @@
 
 **➜ [Interactive dashboard](https://jasper-bolante.github.io/paper-trader/)** — hover/click any term to learn what it means, toggle the chart lines, and browse full trade history.
 
-_Updated 2026-12-10 04:28 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
+_Updated 2026-12-15 15:21 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
 
 ![equity curve](docs/equity_curve.svg)
 
@@ -10,12 +10,12 @@ _Updated 2026-12-10 04:28 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | | |
 |---|---:|
-| **Equity (net of tax reserve)** | **$18,926.04** |
-| Total return since inception | -5.37% |
+| **Equity (net of tax reserve)** | **$18,733.39** |
+| Total return since inception | -6.33% |
 | S&P 500 benchmark (same $ , dividends reinvested) | $19,591.51 (-2.04%) |
-| Positions value | $5,631.80 |
-| Settled cash | $13,307.15 |
-| Unsettled cash (T+1) | $3.50 |
+| Positions value | $5,439.15 |
+| Settled cash | $13,310.65 |
+| Unsettled cash (T+1) | $0.00 |
 | Tax reserve | $16.41 |
 
 ## Risk-adjusted metrics
@@ -32,8 +32,8 @@ _Updated 2026-12-10 04:28 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | Symbol | Qty | Avg basis | Last | Value | Unrealized | Stop |
 |---|---:|---:|---:|---:|---:|---:|
-| EL | 10 | $105.95 | $112.39 | $1,123.90 | $64.42 | $103.42 |
-| SPY | 5 | $743.10 | $726.38 | $3,631.90 | $-83.60 | — |
+| EL | 10 | $105.95 | $108.00 | $1,080.00 | $20.52 | $103.42 |
+| SPY | 5 | $743.10 | $696.63 | $3,483.15 | $-232.35 | — |
 | TECH | 12 | $72.32 | $73.00 | $876.00 | $8.16 | $65.70 |
 
 ## Realized gains & tax
@@ -46,6 +46,9 @@ Dividends received: $109.41. Assumed rates: 24% short-term, 15% long-term, 15% d
 
 ## Recent decisions
 
+- `2026-12-15T15:21` no_trade — no signals crossed action thresholds this hour
+- `2026-12-15T15:21` no_trade skip_entry — no entries: drawdown state 'no_buys'
+- `2026-12-10T04:28` system — eod_complete
 - `2026-12-09T00:16` system — eod_complete
 - `2026-12-08T03:07` system — eod_complete
 - `2026-12-04T21:35` system — eod_complete
@@ -58,8 +61,5 @@ Dividends received: $109.41. Assumed rates: 24% short-term, 15% long-term, 15% d
 - `2026-12-02T16:44` exit sell **VEEV** — trailing stop 10%
 - `2026-12-02T16:44` exit sell **WST** — trailing stop 10%
 - `2026-12-01T04:07` system — eod_complete
-- `2026-12-01T04:07` system **EL** — cash settles on pay date; 15% dividend tax reserved
-- `2026-11-27T22:16` system — eod_complete
-- `2026-11-25T22:40` system — eod_complete
 
 _Full decision log: `state/decisions.jsonl` · full history: `state/trader.db`_
