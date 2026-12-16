@@ -3518,3 +3518,4 @@
 {"ts": "2026-12-15T15:21:36+00:00", "run_id": "20261215T102134-de1283", "kind": "hold", "symbol": "TECH", "action": "hold", "detail": {"qty": 12.0, "last": 73, "rank": 25, "ma_exit": 72.3937, "held_trading_days": 74, "stop": 65.7}}
 {"ts": "2026-12-15T15:21:36+00:00", "run_id": "20261215T102134-de1283", "kind": "no_trade", "symbol": null, "action": "skip_entry", "detail": {"symbol": null, "reason": "no entries: drawdown state 'no_buys'"}}
 {"ts": "2026-12-15T15:21:36+00:00", "run_id": "20261215T102134-de1283", "kind": "no_trade", "symbol": null, "action": null, "detail": {"reason": "no signals crossed action thresholds this hour", "drawdown_state": "no_buys", "equity": 18733.39, "settled_cash": 13310.65, "positions": 3}}
+{"ts": "2026-12-16T21:53:50+00:00", "run_id": "20261216T165350-918bb0", "kind": "system", "symbol": null, "action": null, "detail": {"event": "eod_complete", "equity": 18707.04, "hwm": 20726.58}}
