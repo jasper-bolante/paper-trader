@@ -2,7 +2,7 @@
 
 **➜ [Interactive dashboard](https://jasper-bolante.github.io/paper-trader/)** — hover/click any term to learn what it means, toggle the chart lines, and browse full trade history.
 
-_Updated 2026-12-23 00:40 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
+_Updated 2026-12-23 19:40 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
 
 ![equity curve](docs/equity_curve.svg)
 
@@ -10,10 +10,10 @@ _Updated 2026-12-23 00:40 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | | |
 |---|---:|
-| **Equity (net of tax reserve)** | **$18,856.90** |
-| Total return since inception | -5.72% |
+| **Equity (net of tax reserve)** | **$18,877.90** |
+| Total return since inception | -5.61% |
 | S&P 500 benchmark (same $ , dividends reinvested) | $19,651.93 (-1.74%) |
-| Positions value | $4,519.10 |
+| Positions value | $4,540.10 |
 | Settled cash | $14,344.28 |
 | Unsettled cash (T+1) | $11.68 |
 | Tax reserve | $18.16 |
@@ -32,7 +32,7 @@ _Updated 2026-12-23 00:40 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | Symbol | Qty | Avg basis | Last | Value | Unrealized | Stop |
 |---|---:|---:|---:|---:|---:|---:|
-| SPY | 5 | $743.10 | $728.62 | $3,643.10 | $-72.40 | — |
+| SPY | 5 | $743.10 | $732.82 | $3,664.10 | $-51.40 | — |
 | TECH | 12 | $72.32 | $73.00 | $876.00 | $8.16 | $65.70 |
 
 ## Realized gains & tax
@@ -45,6 +45,9 @@ Dividends received: $121.09. Assumed rates: 24% short-term, 15% long-term, 15% d
 
 ## Recent decisions
 
+- `2026-12-23T19:40` no_trade — no signals crossed action thresholds this hour
+- `2026-12-23T19:40` no_trade skip_entry — no entries: drawdown state 'no_buys'
+- `2026-12-23T00:40` system — eod_complete
 - `2026-12-22T19:59` no_trade — no signals crossed action thresholds this hour
 - `2026-12-22T19:59` no_trade skip_entry — no entries: drawdown state 'no_buys'
 - `2026-12-21T21:48` system — eod_complete
@@ -57,8 +60,5 @@ Dividends received: $121.09. Assumed rates: 24% short-term, 15% long-term, 15% d
 - `2026-12-17T18:35` no_trade skip_entry — no entries: drawdown state 'no_buys'
 - `2026-12-17T18:35` exit sell **EL** — trailing stop 10%
 - `2026-12-16T21:53` system — eod_complete
-- `2026-12-15T15:21` no_trade — no signals crossed action thresholds this hour
-- `2026-12-15T15:21` no_trade skip_entry — no entries: drawdown state 'no_buys'
-- `2026-12-10T04:28` system — eod_complete
 
 _Full decision log: `state/decisions.jsonl` · full history: `state/trader.db`_
