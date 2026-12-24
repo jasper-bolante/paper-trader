@@ -2,7 +2,7 @@
 
 **➜ [Interactive dashboard](https://jasper-bolante.github.io/paper-trader/)** — hover/click any term to learn what it means, toggle the chart lines, and browse full trade history.
 
-_Updated 2026-12-23 19:40 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
+_Updated 2026-12-24 00:41 UTC · inception 2026-07-08 · drawdown state: **no_buys**_
 
 ![equity curve](docs/equity_curve.svg)
 
@@ -10,10 +10,10 @@ _Updated 2026-12-23 19:40 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | | |
 |---|---:|
-| **Equity (net of tax reserve)** | **$18,877.90** |
-| Total return since inception | -5.61% |
-| S&P 500 benchmark (same $ , dividends reinvested) | $19,651.93 (-1.74%) |
-| Positions value | $4,540.10 |
+| **Equity (net of tax reserve)** | **$18,886.20** |
+| Total return since inception | -5.57% |
+| S&P 500 benchmark (same $ , dividends reinvested) | $19,809.98 (-0.95%) |
+| Positions value | $4,548.40 |
 | Settled cash | $14,344.28 |
 | Unsettled cash (T+1) | $11.68 |
 | Tax reserve | $18.16 |
@@ -22,17 +22,17 @@ _Updated 2026-12-23 19:40 UTC · inception 2026-07-08 · drawdown state: **no_bu
 
 | Metric | Portfolio | Benchmark |
 |---|---:|---:|
-| Total return | -5.78% | -1.91% |
-| Annualized volatility | 11.94% | 18.42% |
-| Sharpe (rf 4%) | -1.42 | -0.37 |
+| Total return | -5.63% | -1.12% |
+| Annualized volatility | 11.89% | 18.38% |
+| Sharpe (rf 4%) | -1.38 | -0.27 |
 | Max drawdown | 10.59% | 10.96% |
-| EOD observations | 111 | 111 |
+| EOD observations | 112 | 112 |
 
 ## Positions
 
 | Symbol | Qty | Avg basis | Last | Value | Unrealized | Stop |
 |---|---:|---:|---:|---:|---:|---:|
-| SPY | 5 | $743.10 | $732.82 | $3,664.10 | $-51.40 | — |
+| SPY | 5 | $743.10 | $734.48 | $3,672.40 | $-43.10 | — |
 | TECH | 12 | $72.32 | $73.00 | $876.00 | $8.16 | $65.70 |
 
 ## Realized gains & tax
